@@ -1,10 +1,10 @@
 {
-  "versionCode": 125,
-  "versionName": "2.9.10.95",
+  "versionCode": 164,
+  "versionName": "2.9.10.134",
   "apkUrl": "https://github.com/rafyr9-png/easytagg-updates/releases/latest/download/EasyTagg.apk",
   "downloadUrl": "https://github.com/rafyr9-png/easytagg-updates/releases/latest/download/EasyTagg.apk",
   "required": false,
-  "title": "Easy Tagg v2.9.10.95 available",
-  "message": "The update system now accepts both apkUrl and downloadUrl, preventing false 'not published yet' messages.",
-  "releaseNotes": "Fixes the GitHub update download link compatibility by supporting both apkUrl and downloadUrl. Improves missing or invalid link messages while preserving optional updates and all existing Easy Tagg functionality."
+  "title": "Easy Tagg v2.9.10.134 available",
+  "message": "A new Easy Tagg update is available with the complete confirmed v133 workflow and synchronized GitHub update identification.",
+  "releaseNotes": "Preserves the complete confirmed v133 functionality and synchronizes the installed version identity with GitHub updates so the app does not offer the installed release to itself."
 }
