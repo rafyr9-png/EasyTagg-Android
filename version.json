@@ -1,21 +1,9 @@
 {
-  "version": 3,
-  "artifactType": {
-    "type": "APK",
-    "kind": "Directory"
-  },
-  "applicationId": "com.easytagg.daily",
-  "variantName": "release",
-  "elements": [
-    {
-      "type": "SINGLE",
-      "filters": [],
-      "attributes": [],
-      "versionCode": 165,
-      "versionName": "2.9.10.135",
-      "outputFile": "app-release.apk"
-    }
-  ],
-  "elementType": "File",
-  "minSdkVersionForDexing": 23
+  "versionCode": 165,
+  "versionName": "2.9.10.135",
+  "apkUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.135/EasyTagg.apk",
+  "downloadUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.135/EasyTagg.apk",
+  "required": false,
+  "title": "Easy Tagg Update",
+  "message": "A new version of Easy Tagg is available."
 }
