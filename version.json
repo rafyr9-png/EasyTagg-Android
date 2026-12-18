@@ -1,9 +1,10 @@
 {
-  "versionCode": 165,
-  "versionName": "2.9.10.135",
-  "apkUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.135/EasyTagg.apk",
-  "downloadUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.135/EasyTagg.apk",
-  "required": false,
-  "title": "Easy Tagg Update",
-  "message": "A new version of Easy Tagg is available."
+  "versionCode": 166,
+  "versionName": "2.9.10.136",
+  "apkUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.136/EasyTagg.apk",
+  "downloadUrl": "https://github.com/rafyr9-png/EasyTagg-Android/releases/download/v2.9.10.136/EasyTagg.apk",
+  "required": true,
+  "requiredAfter": "2026-12-31T00:00:00-04:00",
+  "title": "Mandatory Update",
+  "message": "This version has expired. Please update Easy Tagg to continue."
 }
